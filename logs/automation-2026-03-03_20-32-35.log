@@ -1,0 +1,133 @@
+2026-03-03 20:32:39 [main] INFO  BaseTest - Starting add to cart test
+2026-03-03 20:32:39 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:32:40 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:32:40 [main] INFO  InventoryPage - verifying if inventory page is displayed
+2026-03-03 20:32:40 [main] INFO  InventoryPage - Successfully verified inventory page display
+2026-03-03 20:32:40 [main] INFO  InventoryPage - Adding product Sauce Labs Backpack to cart
+2026-03-03 20:32:40 [main] INFO  InventoryPage - Successfully added product Sauce Labs Backpack to cert
+2026-03-03 20:32:40 [main] INFO  InventoryPage - Getting cart badge count
+2026-03-03 20:32:40 [main] INFO  InventoryPage - Opening the cart
+2026-03-03 20:32:40 [main] INFO  InventoryPage - Successfully opened the cart
+2026-03-03 20:32:40 [main] INFO  CartPage - Verifying if CartPage is loaded
+2026-03-03 20:32:40 [main] INFO  CartPage - Successfully verified the CartPage loading
+2026-03-03 20:32:40 [main] INFO  CartPage - Verifying if added product Sauce Labs Backpack is present in the cart
+2026-03-03 20:32:40 [main] INFO  CartPage - Successfully verified the added product Sauce Labs Backpack in the cart
+2026-03-03 20:32:40 [main] INFO  CartPage - Getting the product count in the cart
+2026-03-03 20:32:40 [main] INFO  CartPage - Successully got the product count in the cart
+2026-03-03 20:32:42 [main] INFO  BaseTest - Starting add to cart test
+2026-03-03 20:32:42 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:32:42 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:32:42 [main] INFO  InventoryPage - verifying if inventory page is displayed
+2026-03-03 20:32:42 [main] INFO  InventoryPage - Successfully verified inventory page display
+2026-03-03 20:32:42 [main] INFO  InventoryPage - Adding product Sauce Labs Backpack to cart
+2026-03-03 20:32:42 [main] INFO  InventoryPage - Successfully added product Sauce Labs Backpack to cert
+2026-03-03 20:32:42 [main] INFO  InventoryPage - Getting cart badge count
+2026-03-03 20:32:44 [main] INFO  BaseTest - Starting add to cart test
+2026-03-03 20:32:44 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:32:45 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:32:45 [main] INFO  InventoryPage - verifying if inventory page is displayed
+2026-03-03 20:32:45 [main] INFO  InventoryPage - Successfully verified inventory page display
+2026-03-03 20:32:45 [main] INFO  InventoryPage - Adding product Sauce Labs Backpack to cart
+2026-03-03 20:32:45 [main] INFO  InventoryPage - Successfully added product Sauce Labs Backpack to cert
+2026-03-03 20:32:45 [main] INFO  InventoryPage - Getting cart badge count
+2026-03-03 20:32:45 [main] INFO  InventoryPage - Opening the cart
+2026-03-03 20:32:45 [main] INFO  InventoryPage - Successfully opened the cart
+2026-03-03 20:32:45 [main] INFO  CartPage - Verifying if CartPage is loaded
+2026-03-03 20:32:45 [main] INFO  CartPage - Successfully verified the CartPage loading
+2026-03-03 20:32:45 [main] INFO  CartPage - Verifying if added product Bike Light is present in the cart
+2026-03-03 20:32:45 [main] INFO  CartPage - Successfully verified the added product Bike Light in the cart
+2026-03-03 20:32:47 [main] INFO  BaseTest - Starting add to cart test
+2026-03-03 20:32:47 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:32:47 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:32:47 [main] INFO  InventoryPage - verifying if inventory page is displayed
+2026-03-03 20:32:47 [main] INFO  InventoryPage - Successfully verified inventory page display
+2026-03-03 20:32:47 [main] INFO  InventoryPage - Adding product Sauce Labs Backpack to cart
+2026-03-03 20:32:48 [main] INFO  InventoryPage - Successfully added product Sauce Labs Backpack to cert
+2026-03-03 20:32:48 [main] INFO  InventoryPage - Getting cart badge count
+2026-03-03 20:32:48 [main] INFO  InventoryPage - Opening the cart
+2026-03-03 20:32:48 [main] INFO  InventoryPage - Successfully opened the cart
+2026-03-03 20:32:48 [main] INFO  CartPage - Verifying if CartPage is loaded
+2026-03-03 20:32:48 [main] INFO  CartPage - Successfully verified the CartPage loading
+2026-03-03 20:32:48 [main] INFO  CartPage - Checking out the cart
+2026-03-03 20:32:48 [main] INFO  CartPage - Successfully clicked on Checkout button on CartPage
+2026-03-03 20:32:48 [main] INFO  CheckoutInfoPage - Verifying if CheckoutInfo Page is loaded
+2026-03-03 20:32:48 [main] INFO  CheckoutInfoPage - successfully verified the loading of CheckoutInfoPage
+2026-03-03 20:32:48 [main] INFO  CheckoutInfoPage - Filling checkout info page
+2026-03-03 20:32:48 [main] INFO  CheckoutInfoPage - Successfully filled checkout info 
+2026-03-03 20:32:48 [main] INFO  CheckoutInfoPage - Continuing with checkout on CheckoutInfo page
+2026-03-03 20:32:48 [main] INFO  CheckoutInfoPage - Successfully clicked on continue button
+2026-03-03 20:32:48 [main] INFO  CheckoutOverviewPage - verifying if CheckoutOverview Page is loaded
+2026-03-03 20:32:48 [main] INFO  CheckoutOverviewPage - Successfully navigated to CheckoutOverview page
+2026-03-03 20:32:48 [main] INFO  CheckoutOverviewPage - Continuing with finish checkout
+2026-03-03 20:32:48 [main] INFO  CheckoutOverviewPage - Finished checkout
+2026-03-03 20:32:48 [main] INFO  CheckoutCompletePage - Verifying if CheckoutCompletionPage is loaded
+2026-03-03 20:32:48 [main] INFO  CheckoutCompletePage - Successfully verified the loading of CheckoutCompletionPage
+2026-03-03 20:32:48 [main] INFO  CheckoutCompletePage - Getting checkout completion message
+2026-03-03 20:32:48 [main] INFO  CheckoutCompletePage - successfully got checkout completion messsage
+2026-03-03 20:32:50 [main] INFO  BaseTest - Starting add to cart test
+2026-03-03 20:32:50 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:32:51 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:32:51 [main] INFO  InventoryPage - verifying if inventory page is displayed
+2026-03-03 20:32:51 [main] INFO  InventoryPage - Successfully verified inventory page display
+2026-03-03 20:32:51 [main] INFO  InventoryPage - Adding product Sauce Labs Backpack to cart
+2026-03-03 20:32:51 [main] INFO  InventoryPage - Successfully added product Sauce Labs Backpack to cert
+2026-03-03 20:32:51 [main] INFO  InventoryPage - Getting cart badge count
+2026-03-03 20:32:51 [main] INFO  InventoryPage - Opening the cart
+2026-03-03 20:32:51 [main] INFO  InventoryPage - Successfully opened the cart
+2026-03-03 20:32:51 [main] INFO  CartPage - Verifying if CartPage is loaded
+2026-03-03 20:32:51 [main] INFO  CartPage - Successfully verified the CartPage loading
+2026-03-03 20:32:51 [main] INFO  CartPage - Checking out the cart
+2026-03-03 20:32:51 [main] INFO  CartPage - Successfully clicked on Checkout button on CartPage
+2026-03-03 20:32:51 [main] INFO  CheckoutInfoPage - Verifying if CheckoutInfo Page is loaded
+2026-03-03 20:32:51 [main] INFO  CheckoutInfoPage - successfully verified the loading of CheckoutInfoPage
+2026-03-03 20:32:51 [main] INFO  CheckoutInfoPage - Filling checkout info page
+2026-03-03 20:32:51 [main] INFO  CheckoutInfoPage - Successfully filled checkout info 
+2026-03-03 20:32:51 [main] INFO  CheckoutInfoPage - Continuing with checkout on CheckoutInfo page
+2026-03-03 20:32:51 [main] INFO  CheckoutInfoPage - Successfully clicked on continue button
+2026-03-03 20:32:51 [main] INFO  CheckoutInfoPage - Verifying if there are any errors on CheckoutInfoPage
+2026-03-03 20:32:51 [main] INFO  CheckoutInfoPage - Successfully verified for errors
+2026-03-03 20:32:53 [main] INFO  BaseTest - Starting valid login test
+2026-03-03 20:32:53 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:32:53 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:32:54 [main] INFO  InventoryPage - Item not found
+2026-03-03 20:32:56 [main] INFO  BaseTest - Starting valid login test
+2026-03-03 20:32:56 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:32:56 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:32:56 [main] INFO  InventoryPage - verifying if inventory page is displayed
+2026-03-03 20:32:56 [main] INFO  InventoryPage - Successfully verified inventory page display
+2026-03-03 20:32:56 [main] INFO  BaseTest - Login test completed successfully
+2026-03-03 20:32:56 [main] INFO  InventoryPage - Verifying if the product list is visible
+2026-03-03 20:32:56 [main] INFO  InventoryPage - Successfully verified if product list is displayed
+2026-03-03 20:32:56 [main] INFO  InventoryPage - Verifying if cart icon is displayed
+2026-03-03 20:32:59 [main] INFO  BaseTest - Starting locked login test
+2026-03-03 20:32:59 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:32:59 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:32:59 [main] INFO  LoginPage - Getting login error messages
+2026-03-03 20:32:59 [main] INFO  LoginPage - Verifying login errors
+2026-03-03 20:32:59 [main] INFO  LoginPage - successfully instantiated fluent wait
+2026-03-03 20:32:59 [main] INFO  LoginPage - Successfully verified login errors
+2026-03-03 20:32:59 [main] INFO  BaseTest - Locked Login test completed successfully
+2026-03-03 20:33:01 [main] INFO  BaseTest - Starting invalid login test
+2026-03-03 20:33:01 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:33:02 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:33:02 [main] INFO  LoginPage - Getting login error messages
+2026-03-03 20:33:02 [main] INFO  LoginPage - Verifying login errors
+2026-03-03 20:33:02 [main] INFO  LoginPage - successfully instantiated fluent wait
+2026-03-03 20:33:02 [main] INFO  LoginPage - Successfully verified login errors
+2026-03-03 20:33:02 [main] INFO  BaseTest - Invalid Login test completed successfully
+2026-03-03 20:33:04 [main] INFO  BaseTest - Starting add to cart test
+2026-03-03 20:33:04 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:33:04 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:33:04 [main] INFO  InventoryPage - verifying if inventory page is displayed
+2026-03-03 20:33:04 [main] INFO  InventoryPage - Successfully verified inventory page display
+2026-03-03 20:33:04 [main] INFO  InventoryPage - Adding product Sauce Labs Mouse to cart
+2026-03-03 20:33:17 [main] INFO  BaseTest - Starting valid login test
+2026-03-03 20:33:17 [main] INFO  LoginPage - Entering login information
+2026-03-03 20:33:17 [main] INFO  LoginPage - Successfully entered login information and clicked on login button
+2026-03-03 20:33:17 [main] INFO  InventoryPage - verifying if inventory page is displayed
+2026-03-03 20:33:17 [main] INFO  InventoryPage - Successfully verified inventory page display
+2026-03-03 20:33:17 [main] INFO  BaseTest - Login test completed successfully
+2026-03-03 20:33:17 [main] INFO  InventoryPage - Selecting sort method
+2026-03-03 20:33:17 [main] INFO  InventoryPage - Successfully selected sort method
+2026-03-03 20:33:17 [main] INFO  InventoryPage - Verifying if the inventory is sorted in ascending order or not
+2026-03-03 20:33:17 [main] INFO  InventoryPage - Successfully verified the order of inventory items
